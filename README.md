@@ -1,8 +1,7 @@
-# Schuette Home — APK downloads
+# Hello Home — downloads
 
-Release builds of a private Android TV home-screen app (source in the private repo `VSEE-Dashboard`), published here only so the TV box can download them with Downloader.
+APK releases of **Hello Home**, a free family home screen for Android TV boxes (built for the VSee Box).
 
-- **Latest:** `github.com/schuettemarkus/sh/releases/latest/download/s.apk` (v1.3.0, 2026-12-20)
-- **Status (checked 2026-12-21):** ✅ The download link works.
+On the TV, open **Downloader** and type: **`is.gd/hellohome`**
 
-New builds are published with `scripts/publish.sh` in the source repo.
+That short link always points at the latest release.
